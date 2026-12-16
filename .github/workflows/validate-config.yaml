@@ -49,7 +49,9 @@ jobs:
 
       - name: "Comment On PR"
         id: comment-diff
-        if: ${{ github.event_name != 'workflow_dispatch' }}
+        if: >-
+          github.event_name != 'workflow_dispatch' &&
+          github.event.pull_request.head.repo.full_name == github.repository
         uses: carpentries/actions/comment-diff@main
         with:
           pr: ${{ env.PR_NUMBER }}
