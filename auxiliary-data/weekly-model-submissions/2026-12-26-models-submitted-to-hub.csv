@@ -1,0 +1,8 @@
+model_id,target,designated
+Emory-EpiRSI,wk inc rsv hosp,TRUE
+Google_SAI-RSVEns,wk inc rsv hosp,TRUE
+Miutrix-GBQR_ED,wk inc rsv hosp,FALSE
+NAU-epymorph,wk inc rsv hosp,TRUE
+NAU-epymorph_strata,wk inc rsv hosp,TRUE
+rkrishna-rsv_predictor,wk inc rsv hosp,TRUE
+rkrishna-rsv_predictor,wk inc rsv prop ed visits,TRUE
