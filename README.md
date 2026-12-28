@@ -363,6 +363,26 @@ The forecasts in this Hub are produced by independent modeling teams, and citing
 
 If you would like help identifying or contacting the relevant teams, email [rsvhub@cdc.gov](mailto:rsvhub@cdc.gov).
 
+### Citing Target Data Sources
+
+The observed data these forecasts are scored against are not produced by the
+Hub. If your work uses the Hub's target data, please also cite the originating
+CDC sources, using the *Suggested Citation* given on each dataset's page:
+
+- **Hospital admissions** — the `totalconfrsvnewadm` column of the [National Healthcare
+  Safety Network](https://www.cdc.gov/nhsn/index.html) (NHSN) [Weekly Hospital
+  Respiratory Data (HRD) Metrics by
+  Jurisdiction](https://data.cdc.gov/Public-Health-Surveillance/Weekly-Hospital-Respiratory-Data-HRD-Metrics-by-Ju/ua7e-t2fy/about_data)
+- **Emergency department visits** — the `percent_visits_rsv` column of the [National
+  Syndromic Surveillance Program](https://www.cdc.gov/nssp/index.html) (NSSP)
+  [Emergency Department Visit Trajectories by State and Sub-State
+  Regions](https://data.cdc.gov/Public-Health-Surveillance/NSSP-Emergency-Department-Visit-Trajectories-by-St/rdmq-nq56/about_data)
+
+> [!NOTE]
+>
+> Both datasets are revised after initial publication, so record the access date
+and, where it matters, the `as_of` date of the Hub target data you used.
+
 ### Data License And Reuse
 
 We (the Hub maintainers) are grateful to the teams who produce these forecasts and make them publicly available. Teams release their forecasts under a license of their choosing, recorded in the [`license`](model-metadata/README.md#license) field of their model metadata. Most forecasts in this Hub are released under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/deed.en), which requires attribution to the originating team. A smaller number are released under `CC0-1.0`, which waives attribution. Please consult the license of each model whose data you use and follow its terms.
