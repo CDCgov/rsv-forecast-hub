@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: RSV Forecast Hub
+type: dataset
+message: >-
+  If you use data from this Hub, please cite both the Hub itself (using this
+  file) and the modeling teams whose forecasts you used, as described in the
+  "How To Cite" section of the README.
+authors:
+  - name: >-
+      Centers for Disease Control and Prevention, Center for Forecasting and
+      Outbreak Analytics
+    website: "https://www.cdc.gov/forecast-outbreak-analytics/"
+  - name: RSV Forecast Hub contributing teams
+    website: "https://github.com/CDCgov/rsv-forecast-hub/tree/main/model-metadata"
+abstract: >-
+  Collaborative nowcasts and forecasts of weekly confirmed RSV hospital
+  admissions and of the weekly proportion of emergency department visits due to
+  RSV, for the United States and its jurisdictions. Forecasts are contributed
+  by independent modeling teams, collected in the Hubverse model output format,
+  and coordinated by the CDC Center for Forecasting and Outbreak Analytics.
+keywords:
+  - RSV
+  - respiratory syncytial virus
+  - forecasting
+  - nowcasting
+  - infectious disease
+  - epidemiology
+  - hubverse
+  - ensemble
+repository-code: "https://github.com/CDCgov/rsv-forecast-hub"
+license: Apache-2.0
+contact:
+  - name: CDC/CFA Short-Term Forecasts Team
+    email: rsvhub@cdc.gov

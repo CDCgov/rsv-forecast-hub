@@ -1,0 +1,40 @@
+team_name: "Ryan Krishna"
+team_abbr: "rkrishna"
+model_name: "RSV Predictor"
+model_abbr: "rsv_predictor"
+model_contributors:
+  - name: "Ryan Krishna"
+    affiliation: "Independent"
+    email: "cygnus234@gmail.com"
+license: "CC0-1.0"
+designated_model: true
+data_inputs: >-
+  RSV Forecast Hub weekly NHSN laboratory-confirmed hospital admissions
+  and NSSP emergency department visit proportions, including archived
+  reports as available at the forecast origin. Location populations,
+  regional groupings and calendar features.
+methods: >-
+  We correct for reporting delays and combine statistical and machine
+  learning forecasts of hospital admissions and emergency visit shares.
+  National admissions aggregate correlated local draws.
+methods_long: >-
+  We fit the model each week using the release available at the forecast
+  date. Historical revisions inform estimates of the most recent week's
+  admissions and corrections to recent counts. We combine count models,
+  quantile regressions, tree models and neural networks to predict
+  admissions. Where recent emergency visit data are available, a second
+  model relates hospital growth to changes in the share of emergency visits
+  attributed to RSV. We average over possible future visit shares and
+  give this model more weight where recent admissions and visit shares
+  are higher. For the national forecast we sum simulated local admissions
+  with shared regional and national variation and adjust for historical
+  differences between the national total and the sum of local reports.
+  Emergency visit forecasts combine seasonal and recent trends with
+  neural network predictions. The national visit model also trains on
+  population-weighted groups of states. We report 23 quantiles per task.
+  No forecasts from other teams enter these predictions.
+ensemble_of_models: true
+ensemble_of_hub_models: false
+website_url: "https://github.com/CDCgov/rsv-forecast-hub/blob/main/model-metadata/rkrishna-rsv_predictor.yml"
+designated_github_users: ["Velociturtle"]
+model_version: "2.0"
