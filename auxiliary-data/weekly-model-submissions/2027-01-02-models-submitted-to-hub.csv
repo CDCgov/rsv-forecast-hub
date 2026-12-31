@@ -1,0 +1,9 @@
+model_id,target,designated
+CMU-TimeSeries,wk inc rsv hosp,TRUE
+Emory-EpiRSI,wk inc rsv hosp,TRUE
+Google_SAI-RSVEns,wk inc rsv hosp,TRUE
+NAU-epymorph,wk inc rsv hosp,TRUE
+NAU-epymorph_strata,wk inc rsv hosp,TRUE
+YHatLabs-Chakra,wk inc rsv hosp,TRUE
+CMU-TimeSeries,wk inc rsv prop ed visits,TRUE
+YHatLabs-Chakra,wk inc rsv prop ed visits,TRUE
